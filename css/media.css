@@ -1,0 +1,88 @@
+@media (max-width: 900px) {
+    #nav-bar img{
+        width: 90px;
+        margin-left: 40px;
+    }
+    #nav-bar ul{
+        display: flex;
+        margin-right: 70px;
+    }
+    header .content {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 60%;
+    }
+    header .content h1{
+        font-size: 30px;
+        color: white; 
+        text-align: center;
+    }
+    header .content p{
+        color: white;
+        font-size: 16px;
+        margin: 18px 0px 30px ;
+    }
+    header .Primary-text{
+        font-size: 30px;
+    }
+    
+}
+/* ================================================ */
+@media (max-width: 600px) {
+    #nav-bar{
+        flex-direction: column;
+    }
+    #nav-bar ul a{
+        font-size: 16px;
+    }
+    #about .container{
+        display: flex;
+        flex-direction: column;
+    }
+    #about .about-txt{
+        width: 90%;
+        padding-left: 40px;
+        padding-bottom: 50px;
+    }
+    #about .container .about-img{
+        display: none;
+    }
+    .offer-item{
+        flex-direction: column;
+    }
+    .offer-item div{
+        padding-bottom: 30px;
+    }
+    #gallery .gallery-img{
+        flex-direction: column;
+        width: 90%;
+    }
+    #gallery .gallery-img img{
+        border-radius: 12px;
+    }
+    #menu .menu--item{
+        display: block; 
+        justify-content: center;
+        width: 100%; 
+    }
+    .cont{
+        display: block; 
+        height: auto; 
+        padding: 30px 0;
+    }
+    #form .contact-contant{
+        flex-direction: column;
+    }
+    #form form{
+        width: 80%;
+        margin: auto;
+    }
+    .contact-info{
+        width: 80%;
+        margin: auto;
+    }    
+    
+    
+}
